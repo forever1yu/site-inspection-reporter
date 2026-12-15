@@ -1,0 +1,12 @@
+Site Inspection Reporter
+Copyright 2026 forever1yu
+
+Includes SheetJS Community Edition, redistributed through @e965/xlsx 0.20.3.
+Copyright (C) 2012-present SheetJS LLC
+https://sheetjs.com/
+Licensed under the Apache License, Version 2.0.
+See vendor/LICENSE.txt for the complete third-party license.
+The vendored JavaScript is redistributed without source modifications.
+
+Development was assisted by OpenAI Codex. Application rules, synthetic fixtures,
+build scripts and documentation are maintained as part of this project.
